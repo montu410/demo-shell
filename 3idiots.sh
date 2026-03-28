@@ -1,7 +1,6 @@
 #!/bin/bash
 helo="rancho"
-villon="virus"
-echo "3 iniots ka hai $helo"
+villon="vir"
 echo "villan bhi hai $villon"
 echo "current user is $USER"
 echo "current user is $USER"
